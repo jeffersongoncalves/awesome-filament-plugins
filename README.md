@@ -65,7 +65,7 @@
 
 | Plugin | Version | Downloads | Stars | Filament |
 |:--|:--:|:--:|:--:|:--:|
-| [**Filament Cookie Consent**](https://github.com/jeffersongoncalves/filament-cookie-consent) | `3.9.0` | 22.1K | ⭐ 9 | v3 · v4 · v5 |
+| [**Filament Cookie Consent**](https://github.com/jeffersongoncalves/filament-cookie-consent) | `3.9.0` | 22.2K | ⭐ 9 | v3 · v4 · v5 |
 
 ## 🇧🇷 Privacy — LGPD (Brazil)
 
@@ -156,10 +156,10 @@
 | [**Filament Admin**](https://github.com/jeffersongoncalves/filament-admin) | `3.3.0` | 9.5K | ⭐ 2 | v3 · v4 · v5 |
 | [**Filament Ban**](https://github.com/jeffersongoncalves/filament-ban) | `3.1.0` | 1.2K | ⭐ 3 | v3 · v4 · v5 |
 | [**Filament Keyable**](https://github.com/jeffersongoncalves/filament-keyable) | `3.1.0` | 1.3K | ⭐ 5 | v3 · v4 · v5 |
-| [**Filament Multi-factor Passkeys**](https://github.com/jeffersongoncalves/filament-multifactor-passkeys) | `2.1.0` | 9.9K | ⭐ 8 | v4 · v5 |
+| [**Filament Multi-factor Passkeys**](https://github.com/jeffersongoncalves/filament-multifactor-passkeys) | `2.1.0` | 10.1K | ⭐ 8 | v4 · v5 |
 | [**Filament Multi-factor WhatsApp**](https://github.com/jeffersongoncalves/filament-multifactor-whatsapp) | `2.1.0` | 2.4K | ⭐ 18 | v4 · v5 |
 | [**Filament OIDC**](https://github.com/jeffersongoncalves/filament-oidc) | `3.1.0` | 267 | ⭐ 3 | v3 · v4 · v5 |
-| [**Filament SAML2**](https://github.com/jeffersongoncalves/filament-saml2) | `3.0.1` | 8 | ⭐ 2 | v3 · v4 · v5 |
+| [**Filament SAML2**](https://github.com/jeffersongoncalves/filament-saml2) | `3.0.1` | 9 | ⭐ 2 | v3 · v4 · v5 |
 | [**Filament Scanner Guard**](https://github.com/jeffersongoncalves/filament-scanner-guard) | `3.33.0` | 2.3K | ⭐ 9 | v3 · v4 · v5 |
 | [**Filament Security Headers**](https://github.com/jeffersongoncalves/filament-security-headers) | `3.0.1` | 8.1K | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Session Management**](https://github.com/jeffersongoncalves/filament-session-management) | `3.0.1` | 219 | ⭐ 1 | v3 · v4 · v5 |
@@ -227,11 +227,11 @@
 | [**Filament Flux**](https://github.com/jeffersongoncalves/filament-flux) | `1.12.1` | 1.3K | ⭐ 16 | v5 |
 | [**Filament Flux Pro**](https://github.com/jeffersongoncalves/filament-flux-pro) | `1.1.0` | 520 | ⭐ 7 | v5 |
 | [**Filament Hidden Action**](https://github.com/jeffersongoncalves/filament-hidden-action) | `2.0.1` | 322 | ⭐ 9 | v4 · v5 |
-| [**Filament Kanban**](https://github.com/jeffersongoncalves/filament-kanban) | `3.0.1` | 483 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament Kanban**](https://github.com/jeffersongoncalves/filament-kanban) | `3.0.1` | 488 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Logo**](https://github.com/jeffersongoncalves/filament-logo) | `3.1.0` | 25.7K | ⭐ 5 | v3 · v4 · v5 |
 | [**Filament Navigation Group**](https://github.com/jeffersongoncalves/filament-navigation-group) | `3.0.0` | 3 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Panel Theme Isolation**](https://github.com/jeffersongoncalves/filament-panel-theme-isolation) | `v3.0.0` | 3 | ⭐ 2 | v3 · v4 · v5 |
-| [**Filament QrCode Field**](https://github.com/jeffersongoncalves/filament-qrcode-field) | `3.1.0` | 15.6K | ⭐ 22 | v3 · v4 · v5 |
+| [**Filament QrCode Field**](https://github.com/jeffersongoncalves/filament-qrcode-field) | `3.1.0` | 15.7K | ⭐ 22 | v3 · v4 · v5 |
 | [**Filament Refresh Sidebar**](https://github.com/jeffersongoncalves/filament-refresh-sidebar) | `2.0.1` | 6.7K | ⭐ 12 | v4 · v5 |
 | [**Filament Skeleton**](https://github.com/jeffersongoncalves/filament-skeleton) | `3.0.0` | 1 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Topbar**](https://github.com/jeffersongoncalves/filament-topbar) | `3.0.2` | 5.2K | ⭐ 24 | v3 · v4 · v5 |
@@ -243,7 +243,7 @@
 | Plugin | Version | Downloads | Stars | Filament |
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Action Export**](https://github.com/jeffersongoncalves/filament-action-export) | `3.9.0` | 6.8K | ⭐ 8 | v3 · v4 · v5 |
-| [**Filament Plugin Core**](https://github.com/jeffersongoncalves/filament-plugin-core) | `3.0.1` | 25.9K | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament Plugin Core**](https://github.com/jeffersongoncalves/filament-plugin-core) | `3.0.1` | 26K | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament PWA**](https://github.com/jeffersongoncalves/filament-pwa) | `3.2.0` | 11.4K | ⭐ 4 | v3 · v4 · v5 |
 | [**Filament Saved Filter**](https://github.com/jeffersongoncalves/filament-saved-filter) | `3.7.0` | 1.7K | ⭐ 3 | v3 · v4 · v5 |
 | [**Filament Sensible Defaults**](https://github.com/jeffersongoncalves/filament-sensible-defaults) | `3.1.2` | 12.8K | ⭐ 2 | v3 · v4 · v5 |
@@ -255,11 +255,11 @@
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Check SSL Widget**](https://github.com/joaopaulolndev/filament-check-ssl-widget) Contribution | `v3.0.0` | 1.8K | ⭐ 18 | v3 · v4 · v5 |
 | [**Filament Edit Env**](https://github.com/joaopaulolndev/filament-edit-env) Contribution | `v3.0.0` | 3.5K | ⭐ 33 | v3 · v4 · v5 |
-| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 500.1K | ⭐ 262 | v3 · v4 · v5 |
-| [**Filament General Settings**](https://github.com/joaopaulolndev/filament-general-settings) Contribution | `v3.0.5` | 55K | ⭐ 190 | v3 · v4 · v5 |
-| [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 289.3K | ⭐ 109 | v3 · v4 · v5 |
+| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 500.8K | ⭐ 262 | v3 · v4 · v5 |
+| [**Filament General Settings**](https://github.com/joaopaulolndev/filament-general-settings) Contribution | `v3.0.5` | 55.1K | ⭐ 190 | v3 · v4 · v5 |
+| [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 289.6K | ⭐ 109 | v3 · v4 · v5 |
 | [**Filament World Clock**](https://github.com/joaopaulolndev/filament-world-clock) Contribution | `v3.0.2` | 31.4K | ⭐ 31 | v3 · v4 · v5 |
-| [**Filament Activity Log**](https://github.com/rmsramos/activitylog) Contribution | `v4.1.1` | 544.7K | ⭐ 323 | v3 · v4 · v5 |
+| [**Filament Activity Log**](https://github.com/rmsramos/activitylog) Contribution | `v4.1.1` | 545.2K | ⭐ 323 | v3 · v4 · v5 |
 
 ---
 
