@@ -217,7 +217,7 @@
 
 | Plugin | Version | Downloads | Stars | Filament |
 |:--|:--:|:--:|:--:|:--:|
-| [**Filament Ace Editor Field**](https://github.com/jeffersongoncalves/filament-ace-editor-field) | `2.1.0` | 15.1K | ⭐ 4 | v4 · v5 |
+| [**Filament Ace Editor Field**](https://github.com/jeffersongoncalves/filament-ace-editor-field) | `2.1.0` | 15.2K | ⭐ 4 | v4 · v5 |
 | [**Filament Additional Information**](https://github.com/jeffersongoncalves/filament-additional-information) | `3.0.0` | 13.2K | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Barcode Field**](https://github.com/jeffersongoncalves/filament-barcode-field) | `3.1.0` | 6.7K | ⭐ 5 | v3 · v4 · v5 |
 | [**Filament BladeWind**](https://github.com/jeffersongoncalves/filament-bladewind) | `3.0.2` | 121 | ⭐ 1 | v3 · v4 · v5 |
@@ -226,8 +226,8 @@
 | [**Filament Editorial Theme**](https://github.com/jeffersongoncalves/filament-editorial-theme) | `3.5.2` | 2.5K | ⭐ 3 | v3 · v4 · v5 |
 | [**Filament Flux**](https://github.com/jeffersongoncalves/filament-flux) | `1.12.1` | 1.3K | ⭐ 16 | v5 |
 | [**Filament Flux Pro**](https://github.com/jeffersongoncalves/filament-flux-pro) | `1.1.0` | 520 | ⭐ 7 | v5 |
-| [**Filament Hidden Action**](https://github.com/jeffersongoncalves/filament-hidden-action) | `2.0.1` | 322 | ⭐ 9 | v4 · v5 |
-| [**Filament Kanban**](https://github.com/jeffersongoncalves/filament-kanban) | `3.0.1` | 492 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament Hidden Action**](https://github.com/jeffersongoncalves/filament-hidden-action) | `2.0.1` | 323 | ⭐ 9 | v4 · v5 |
+| [**Filament Kanban**](https://github.com/jeffersongoncalves/filament-kanban) | `3.0.1` | 493 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Logo**](https://github.com/jeffersongoncalves/filament-logo) | `3.1.0` | 25.7K | ⭐ 5 | v3 · v4 · v5 |
 | [**Filament Navigation Group**](https://github.com/jeffersongoncalves/filament-navigation-group) | `3.0.0` | 3 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Panel Theme Isolation**](https://github.com/jeffersongoncalves/filament-panel-theme-isolation) | `v3.0.0` | 3 | ⭐ 2 | v3 · v4 · v5 |
@@ -246,7 +246,7 @@
 | [**Filament Plugin Core**](https://github.com/jeffersongoncalves/filament-plugin-core) | `3.0.1` | 26K | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament PWA**](https://github.com/jeffersongoncalves/filament-pwa) | `3.2.0` | 11.4K | ⭐ 4 | v3 · v4 · v5 |
 | [**Filament Saved Filter**](https://github.com/jeffersongoncalves/filament-saved-filter) | `3.7.0` | 1.7K | ⭐ 3 | v3 · v4 · v5 |
-| [**Filament Sensible Defaults**](https://github.com/jeffersongoncalves/filament-sensible-defaults) | `3.1.2` | 12.8K | ⭐ 2 | v3 · v4 · v5 |
+| [**Filament Sensible Defaults**](https://github.com/jeffersongoncalves/filament-sensible-defaults) | `3.1.2` | 12.9K | ⭐ 2 | v3 · v4 · v5 |
 | [**Filament Short URL**](https://github.com/jeffersongoncalves/filament-short-url) | `3.10.0` | 1.2K | ⭐ 3 | v3 · v4 · v5 |
 
 ## 🤝 Maintained as collaborator
@@ -255,11 +255,11 @@
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Check SSL Widget**](https://github.com/joaopaulolndev/filament-check-ssl-widget) Contribution | `v3.0.0` | 1.8K | ⭐ 18 | v3 · v4 · v5 |
 | [**Filament Edit Env**](https://github.com/joaopaulolndev/filament-edit-env) Contribution | `v3.0.0` | 3.5K | ⭐ 33 | v3 · v4 · v5 |
-| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 501.4K | ⭐ 262 | v3 · v4 · v5 |
-| [**Filament General Settings**](https://github.com/joaopaulolndev/filament-general-settings) Contribution | `v3.0.5` | 55.2K | ⭐ 190 | v3 · v4 · v5 |
-| [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 290K | ⭐ 109 | v3 · v4 · v5 |
+| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 501.6K | ⭐ 262 | v3 · v4 · v5 |
+| [**Filament General Settings**](https://github.com/joaopaulolndev/filament-general-settings) Contribution | `v3.0.5` | 55.3K | ⭐ 190 | v3 · v4 · v5 |
+| [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 290.1K | ⭐ 109 | v3 · v4 · v5 |
 | [**Filament World Clock**](https://github.com/joaopaulolndev/filament-world-clock) Contribution | `v3.0.2` | 31.5K | ⭐ 31 | v3 · v4 · v5 |
-| [**Filament Activity Log**](https://github.com/rmsramos/activitylog) Contribution | `v4.1.1` | 545.9K | ⭐ 323 | v3 · v4 · v5 |
+| [**Filament Activity Log**](https://github.com/rmsramos/activitylog) Contribution | `v4.1.1` | 546.1K | ⭐ 323 | v3 · v4 · v5 |
 
 ---
 
