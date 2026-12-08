@@ -65,7 +65,7 @@
 
 | Plugin | Version | Downloads | Stars | Filament |
 |:--|:--:|:--:|:--:|:--:|
-| [**Filament Cookie Consent**](https://github.com/jeffersongoncalves/filament-cookie-consent) | `3.9.0` | 22.2K | ⭐ 9 | v3 · v4 · v5 |
+| [**Filament Cookie Consent**](https://github.com/jeffersongoncalves/filament-cookie-consent) | `3.9.0` | 22.3K | ⭐ 9 | v3 · v4 · v5 |
 
 ## 🇧🇷 Privacy — LGPD (Brazil)
 
@@ -158,7 +158,7 @@
 | [**Filament Keyable**](https://github.com/jeffersongoncalves/filament-keyable) | `3.1.0` | 1.3K | ⭐ 5 | v3 · v4 · v5 |
 | [**Filament Multi-factor Passkeys**](https://github.com/jeffersongoncalves/filament-multifactor-passkeys) | `2.1.0` | 10.1K | ⭐ 8 | v4 · v5 |
 | [**Filament Multi-factor WhatsApp**](https://github.com/jeffersongoncalves/filament-multifactor-whatsapp) | `2.1.0` | 2.4K | ⭐ 18 | v4 · v5 |
-| [**Filament OIDC**](https://github.com/jeffersongoncalves/filament-oidc) | `3.1.0` | 267 | ⭐ 3 | v3 · v4 · v5 |
+| [**Filament OIDC**](https://github.com/jeffersongoncalves/filament-oidc) | `3.1.0` | 277 | ⭐ 3 | v3 · v4 · v5 |
 | [**Filament SAML2**](https://github.com/jeffersongoncalves/filament-saml2) | `3.0.1` | 9 | ⭐ 2 | v3 · v4 · v5 |
 | [**Filament Scanner Guard**](https://github.com/jeffersongoncalves/filament-scanner-guard) | `3.33.0` | 2.3K | ⭐ 9 | v3 · v4 · v5 |
 | [**Filament Security Headers**](https://github.com/jeffersongoncalves/filament-security-headers) | `3.0.1` | 8.1K | ⭐ 1 | v3 · v4 · v5 |
@@ -175,7 +175,7 @@
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Crisp**](https://github.com/jeffersongoncalves/filament-crisp) | `3.1.0` | 4 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Help Desk**](https://github.com/jeffersongoncalves/filament-help-desk) | `3.11.1` | 5.4K | ⭐ 17 | v3 · v4 · v5 |
-| [**Filament Knowledge Base**](https://github.com/jeffersongoncalves/filament-knowledge-base) | `3.4.0` | 107 | ⭐ 10 | v3 · v4 · v5 |
+| [**Filament Knowledge Base**](https://github.com/jeffersongoncalves/filament-knowledge-base) | `3.4.0` | 108 | ⭐ 10 | v3 · v4 · v5 |
 | [**Filament Service Desk**](https://github.com/jeffersongoncalves/filament-service-desk) | `3.7.0` | 2.4K | ⭐ 20 | v3 · v4 · v5 |
 | [**Filament Tawk.to**](https://github.com/jeffersongoncalves/filament-tawk-to) | `3.1.0` | 5 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament WhatsApp Widget**](https://github.com/jeffersongoncalves/filament-whatsapp-widget) | `3.1.0` | 2.7K | ⭐ 12 | v3 · v4 · v5 |
@@ -192,7 +192,7 @@
 | [**Filament Open Hours**](https://github.com/jeffersongoncalves/filament-open-hours) | `3.0.0` | 1 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Testimonial**](https://github.com/jeffersongoncalves/filament-testimonial) | `3.1.0` | 4 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Translatable**](https://github.com/jeffersongoncalves/filament-translatable) | `3.1.0` | 2.2K | ⭐ 2 | v3 · v4 · v5 |
-| [**Filament Translation Manager**](https://github.com/jeffersongoncalves/filament-translation-manager) | `3.0.0` | 628 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament Translation Manager**](https://github.com/jeffersongoncalves/filament-translation-manager) | `3.0.0` | 726 | ⭐ 1 | v3 · v4 · v5 |
 
 ## 🔗 Integrations & Automation
 
@@ -210,7 +210,7 @@
 | [**Filament Discord Logger**](https://github.com/jeffersongoncalves/filament-discord-logger) | `3.1.0` | 4 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament One Time Operations**](https://github.com/jeffersongoncalves/filament-one-time-operations) | `3.2.0` | 7.2K | ⭐ 2 | v3 · v4 · v5 |
 | [**Filament Page Cache**](https://github.com/jeffersongoncalves/filament-page-cache) | `3.1.0` | 1.3K | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament Queue Management**](https://github.com/jeffersongoncalves/filament-queue-management) | `3.1.2` | 114 | ⭐ 2 | v3 · v4 · v5 |
+| [**Filament Queue Management**](https://github.com/jeffersongoncalves/filament-queue-management) | `3.1.2` | 117 | ⭐ 2 | v3 · v4 · v5 |
 | [**Filament Satis**](https://github.com/jeffersongoncalves/filament-satis) | `3.13.0` | 61 | ⭐ 8 | v3 · v4 · v5 |
 
 ## 🎨 UI, Fields & Themes
@@ -223,11 +223,11 @@
 | [**Filament BladeWind**](https://github.com/jeffersongoncalves/filament-bladewind) | `3.0.2` | 121 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Carve**](https://github.com/jeffersongoncalves/filament-carve) | `3.1.0` | 6 | ⭐ 2 | v3 · v4 · v5 |
 | [**Filament Domternal Editor Field**](https://github.com/jeffersongoncalves/filament-domternal-editor-field) | `3.0.0` | 2 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament Editorial Theme**](https://github.com/jeffersongoncalves/filament-editorial-theme) | `3.5.2` | 2.4K | ⭐ 3 | v3 · v4 · v5 |
+| [**Filament Editorial Theme**](https://github.com/jeffersongoncalves/filament-editorial-theme) | `3.5.2` | 2.5K | ⭐ 3 | v3 · v4 · v5 |
 | [**Filament Flux**](https://github.com/jeffersongoncalves/filament-flux) | `1.12.1` | 1.3K | ⭐ 16 | v5 |
 | [**Filament Flux Pro**](https://github.com/jeffersongoncalves/filament-flux-pro) | `1.1.0` | 520 | ⭐ 7 | v5 |
 | [**Filament Hidden Action**](https://github.com/jeffersongoncalves/filament-hidden-action) | `2.0.1` | 322 | ⭐ 9 | v4 · v5 |
-| [**Filament Kanban**](https://github.com/jeffersongoncalves/filament-kanban) | `3.0.1` | 490 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament Kanban**](https://github.com/jeffersongoncalves/filament-kanban) | `3.0.1` | 492 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Logo**](https://github.com/jeffersongoncalves/filament-logo) | `3.1.0` | 25.7K | ⭐ 5 | v3 · v4 · v5 |
 | [**Filament Navigation Group**](https://github.com/jeffersongoncalves/filament-navigation-group) | `3.0.0` | 3 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Panel Theme Isolation**](https://github.com/jeffersongoncalves/filament-panel-theme-isolation) | `v3.0.0` | 3 | ⭐ 2 | v3 · v4 · v5 |
@@ -255,11 +255,11 @@
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Check SSL Widget**](https://github.com/joaopaulolndev/filament-check-ssl-widget) Contribution | `v3.0.0` | 1.8K | ⭐ 18 | v3 · v4 · v5 |
 | [**Filament Edit Env**](https://github.com/joaopaulolndev/filament-edit-env) Contribution | `v3.0.0` | 3.5K | ⭐ 33 | v3 · v4 · v5 |
-| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 501K | ⭐ 262 | v3 · v4 · v5 |
+| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 501.4K | ⭐ 262 | v3 · v4 · v5 |
 | [**Filament General Settings**](https://github.com/joaopaulolndev/filament-general-settings) Contribution | `v3.0.5` | 55.2K | ⭐ 190 | v3 · v4 · v5 |
-| [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 289.7K | ⭐ 109 | v3 · v4 · v5 |
+| [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 290K | ⭐ 109 | v3 · v4 · v5 |
 | [**Filament World Clock**](https://github.com/joaopaulolndev/filament-world-clock) Contribution | `v3.0.2` | 31.5K | ⭐ 31 | v3 · v4 · v5 |
-| [**Filament Activity Log**](https://github.com/rmsramos/activitylog) Contribution | `v4.1.1` | 545.5K | ⭐ 323 | v3 · v4 · v5 |
+| [**Filament Activity Log**](https://github.com/rmsramos/activitylog) Contribution | `v4.1.1` | 545.8K | ⭐ 323 | v3 · v4 · v5 |
 
 ---
 
