@@ -164,7 +164,7 @@
 | [**Filament Security Headers**](https://github.com/jeffersongoncalves/filament-security-headers) | `3.0.1` | 8.2K | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Session Management**](https://github.com/jeffersongoncalves/filament-session-management) | `3.0.1` | 219 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Socialite**](https://github.com/jeffersongoncalves/filament-socialite) | `3.0.0` | 1 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament SSO Client**](https://github.com/jeffersongoncalves/filament-sso-client) | `3.0.0` | 78 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament SSO Client**](https://github.com/jeffersongoncalves/filament-sso-client) | `3.0.0` | 79 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament SSO Server**](https://github.com/jeffersongoncalves/filament-sso-server) | `3.0.1` | 7 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Teams**](https://github.com/jeffersongoncalves/filament-teams) | `3.2.0` | 862 | ⭐ 3 | v3 · v4 · v5 |
 | [**Filament User**](https://github.com/jeffersongoncalves/filament-user) | `3.3.0` | 10.2K | ⭐ 2 | v3 · v4 · v5 |
@@ -255,7 +255,7 @@
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Check SSL Widget**](https://github.com/joaopaulolndev/filament-check-ssl-widget) Contribution | `v3.0.0` | 1.8K | ⭐ 18 | v3 · v4 · v5 |
 | [**Filament Edit Env**](https://github.com/joaopaulolndev/filament-edit-env) Contribution | `v3.0.0` | 3.5K | ⭐ 33 | v3 · v4 · v5 |
-| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 501.8K | ⭐ 262 | v3 · v4 · v5 |
+| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 501.9K | ⭐ 262 | v3 · v4 · v5 |
 | [**Filament General Settings**](https://github.com/joaopaulolndev/filament-general-settings) Contribution | `v3.0.5` | 55.3K | ⭐ 190 | v3 · v4 · v5 |
 | [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 290.2K | ⭐ 109 | v3 · v4 · v5 |
 | [**Filament World Clock**](https://github.com/joaopaulolndev/filament-world-clock) Contribution | `v3.0.2` | 31.5K | ⭐ 31 | v3 · v4 · v5 |
