@@ -102,16 +102,16 @@
 
 | Plugin | Version | Downloads | Stars | Filament |
 |:--|:--:|:--:|:--:|:--:|
-| [**Filament CCPA**](https://github.com/jeffersongoncalves/filament-ccpa) | `3.1.0` | 268 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Audit Log**](https://github.com/jeffersongoncalves/filament-ccpa-audit-log) | `3.1.0` | 268 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Breaches**](https://github.com/jeffersongoncalves/filament-ccpa-breaches) | `3.0.0` | 263 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Minors**](https://github.com/jeffersongoncalves/filament-ccpa-minors) | `3.0.0` | 263 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Notices**](https://github.com/jeffersongoncalves/filament-ccpa-notices) | `3.0.0` | 262 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Opt-Out**](https://github.com/jeffersongoncalves/filament-ccpa-opt-out) | `3.0.0` | 263 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Requests**](https://github.com/jeffersongoncalves/filament-ccpa-requests) | `3.0.1` | 264 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Retention**](https://github.com/jeffersongoncalves/filament-ccpa-retention) | `3.1.0` | 268 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Risk Assessments**](https://github.com/jeffersongoncalves/filament-ccpa-risk-assessments) | `3.0.0` | 262 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament CCPA Vendors**](https://github.com/jeffersongoncalves/filament-ccpa-vendors) | `3.0.0` | 262 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA**](https://github.com/jeffersongoncalves/filament-ccpa) | `3.1.0` | 269 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Audit Log**](https://github.com/jeffersongoncalves/filament-ccpa-audit-log) | `3.1.0` | 269 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Breaches**](https://github.com/jeffersongoncalves/filament-ccpa-breaches) | `3.0.0` | 264 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Minors**](https://github.com/jeffersongoncalves/filament-ccpa-minors) | `3.0.0` | 264 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Notices**](https://github.com/jeffersongoncalves/filament-ccpa-notices) | `3.0.0` | 263 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Opt-Out**](https://github.com/jeffersongoncalves/filament-ccpa-opt-out) | `3.0.0` | 264 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Requests**](https://github.com/jeffersongoncalves/filament-ccpa-requests) | `3.0.1` | 265 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Retention**](https://github.com/jeffersongoncalves/filament-ccpa-retention) | `3.1.0` | 269 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Risk Assessments**](https://github.com/jeffersongoncalves/filament-ccpa-risk-assessments) | `3.0.0` | 263 | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament CCPA Vendors**](https://github.com/jeffersongoncalves/filament-ccpa-vendors) | `3.0.0` | 263 | ⭐ 1 | v3 · v4 · v5 |
 
 ## 🇺🇸 Privacy — US state laws
 
@@ -255,11 +255,11 @@
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Check SSL Widget**](https://github.com/joaopaulolndev/filament-check-ssl-widget) Contribution | `v3.0.0` | 1.8K | ⭐ 18 | v3 · v4 · v5 |
 | [**Filament Edit Env**](https://github.com/joaopaulolndev/filament-edit-env) Contribution | `v3.0.0` | 3.5K | ⭐ 33 | v3 · v4 · v5 |
-| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 507K | ⭐ 262 | v3 · v4 · v5 |
+| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 507.1K | ⭐ 262 | v3 · v4 · v5 |
 | [**Filament General Settings**](https://github.com/joaopaulolndev/filament-general-settings) Contribution | `v3.0.5` | 55.8K | ⭐ 190 | v3 · v4 · v5 |
-| [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 292.6K | ⭐ 109 | v3 · v4 · v5 |
+| [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 292.7K | ⭐ 109 | v3 · v4 · v5 |
 | [**Filament World Clock**](https://github.com/joaopaulolndev/filament-world-clock) Contribution | `v3.0.2` | 31.6K | ⭐ 31 | v3 · v4 · v5 |
-| [**Filament Activity Log**](https://github.com/rmsramos/activitylog) Contribution | `v4.1.1` | 551.3K | ⭐ 324 | v3 · v4 · v5 |
+| [**Filament Activity Log**](https://github.com/rmsramos/activitylog) Contribution | `v4.1.1` | 551.4K | ⭐ 324 | v3 · v4 · v5 |
 
 ---
 
