@@ -31,7 +31,7 @@
 | Plugin | Version | Downloads | Stars | Filament |
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Amplitude**](https://github.com/jeffersongoncalves/filament-amplitude) | `3.1.0` | 5 | ⭐ 1 | v3 · v4 · v5 |
-| [**Filament Analytics Core**](https://github.com/jeffersongoncalves/filament-analytics-core) | `3.1.0` | 6.9K | ⭐ 1 | v3 · v4 · v5 |
+| [**Filament Analytics Core**](https://github.com/jeffersongoncalves/filament-analytics-core) | `3.1.0` | 7K | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Clarity**](https://github.com/jeffersongoncalves/filament-clarity) | `3.1.0` | 4 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Cloudflare Web Analytics**](https://github.com/jeffersongoncalves/filament-cloudflare-web-analytics) | `3.1.0` | 5 | ⭐ 1 | v3 · v4 · v5 |
 | [**Filament Fathom**](https://github.com/jeffersongoncalves/filament-fathom) | `3.4.0` | 78 | ⭐ 3 | v3 · v4 · v5 |
@@ -255,7 +255,7 @@
 |:--|:--:|:--:|:--:|:--:|
 | [**Filament Check SSL Widget**](https://github.com/joaopaulolndev/filament-check-ssl-widget) Contribution | `v3.0.0` | 1.8K | ⭐ 18 | v3 · v4 · v5 |
 | [**Filament Edit Env**](https://github.com/joaopaulolndev/filament-edit-env) Contribution | `v3.0.0` | 3.5K | ⭐ 33 | v3 · v4 · v5 |
-| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 506.9K | ⭐ 262 | v3 · v4 · v5 |
+| [**Filament Edit Profile**](https://github.com/joaopaulolndev/filament-edit-profile) Contribution | `v3.0.5` | 507K | ⭐ 262 | v3 · v4 · v5 |
 | [**Filament General Settings**](https://github.com/joaopaulolndev/filament-general-settings) Contribution | `v3.0.5` | 55.8K | ⭐ 190 | v3 · v4 · v5 |
 | [**Filament PDF Viewer**](https://github.com/joaopaulolndev/filament-pdf-viewer) Contribution | `v3.0.3` | 292.6K | ⭐ 109 | v3 · v4 · v5 |
 | [**Filament World Clock**](https://github.com/joaopaulolndev/filament-world-clock) Contribution | `v3.0.2` | 31.6K | ⭐ 31 | v3 · v4 · v5 |
@@ -263,4 +263,4 @@
 
 ---
 
-<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-11. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
+<sub>Generated from [`plugins.json`](https://github.com/jeffersongoncalves/jeffersongoncalves/blob/master/plugins.json) — updated on every change and daily. Last refreshed 2026-12-12. See every list on [my profile](https://github.com/jeffersongoncalves).</sub>
