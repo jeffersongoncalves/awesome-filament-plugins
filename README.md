@@ -153,7 +153,7 @@
 
 | Plugin | Version | Downloads | Stars | Filament |
 |:--|:--:|:--:|:--:|:--:|
-| [**Filament Admin**](https://github.com/jeffersongoncalves/filament-admin) | `3.3.0` | 9.8K | ⭐ 2 | v3 · v4 · v5 |
+| [**Filament Admin**](https://github.com/jeffersongoncalves/filament-admin) | `3.3.0` | 9.9K | ⭐ 2 | v3 · v4 · v5 |
 | [**Filament Ban**](https://github.com/jeffersongoncalves/filament-ban) | `3.1.0` | 1.3K | ⭐ 3 | v3 · v4 · v5 |
 | [**Filament Keyable**](https://github.com/jeffersongoncalves/filament-keyable) | `3.1.0` | 1.3K | ⭐ 5 | v3 · v4 · v5 |
 | [**Filament Multi-factor Passkeys**](https://github.com/jeffersongoncalves/filament-multifactor-passkeys) | `2.1.0` | 10.4K | ⭐ 8 | v4 · v5 |
